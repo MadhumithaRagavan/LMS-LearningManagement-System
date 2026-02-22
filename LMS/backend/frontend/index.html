@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LMS System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎓 Learning Management System</h1>
+<div class="dashboard">
+    <!--all the container divs go inside here-->
+
+
+<div class="container">
+    <h2>Register User</h2>
+    <input type="text" id="name" placeholder="Name">
+    <select id="role">
+        <option value="student">Student</option>
+        <option value="instructor">Instructor</option>
+    </select>
+    <button onclick="registerUser()">Register</button>
+</div>
+
+<div class="container">
+    <h2>Create Course</h2>
+    <input type="text" id="title" placeholder="Course Title">
+    <input type="text" id="instructor" placeholder="Instructor Name">
+    <button onclick="createCourse()">Create</button>
+</div>
+
+<div class="container">
+    <h2>Enroll Student</h2>
+    <input type="text" id="studentName" placeholder="Student Name">
+    <input type="text" id="courseTitle" placeholder="Course Title">
+    <button onclick="enrollStudent()">Enroll</button>
+</div>
+
+<div class="container">
+    <h2>Available Courses</h2>
+    <ul id="courseList"></ul>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
